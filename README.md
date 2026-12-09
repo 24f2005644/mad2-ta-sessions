@@ -1,1 +1,1 @@
-#**Ta Resources of mad2**
+{\Large \textbf{The Resources of mad2}}
