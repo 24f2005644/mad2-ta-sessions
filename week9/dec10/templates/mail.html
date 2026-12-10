@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Mail</title>
+</head>
+<body>
+
+    <h1>Send an Email</h1>
+
+    <form method="POST" action="/send-mail">
+        <p>To: <input type="email" name="to" value="student@example.com" required></p>
+        <p>Subject: <input type="text" name="subject" value="Welcome to MAD2!" required></p>
+        <p>Body:<br><textarea name="body" rows="5" cols="40">Hello! This email was sent by a Celery worker.</textarea></p>
+        <button type="submit">Send with Celery (background)</button>
+       
+    </form>
+
+    <p>Check the inbox at <a href="http://localhost:8025" target="_blank">MailHog (localhost:8025)</a></p>
+
+</body>
+</html>
