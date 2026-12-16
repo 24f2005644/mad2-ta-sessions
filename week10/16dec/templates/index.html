@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Doubt Board</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+</head>
+<body>
+    <h1>Live Doubt Board</h1>
+
+    <div id="app">
+        <!-- SENDING side: student types a doubt -->
+        <div>
+            <label for="doubt">Your Doubt</label>
+            <input type="text" id="doubt" v-model="doubt">
+        </div>
+        <div>
+            <button @click="askDoubt" type="button">Ask</button>
+        </div>
+
+        <!-- RECEIVING side: doubts pushed by SSE appear here -->
+        <h2>Doubts in Class</h2>
+        <div id="doubts"></div>
+    </div>
+</body>
+<script src="../static/script.js"></script>
+</html>
